@@ -1,5 +1,7 @@
 # Claude FC Browser
 
+*Created by [Shyamal Shah](https://github.com/ShyamalShah3)*
+
 Chrome extension + MCP server for automating EA FC Ultimate Team through Claude Code. Manages transfer lists, looks up player prices on FUTBIN in parallel, and batch-lists players for sale — all through your real browser.
 
 ## Architecture
@@ -229,4 +231,4 @@ The extension dispatches full mouse event sequences (`pointerdown` → `mousedow
 
 ## License
 
-MIT
+Apache 2.0
